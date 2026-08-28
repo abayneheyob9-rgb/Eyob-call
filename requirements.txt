@@ -1,0 +1,5 @@
+python-telegram-bot[job-queue]==21.10
+python-dotenv==1.0.1
+dateparser==1.2.1
+openai==1.59.6
+tzdata==2025.1
